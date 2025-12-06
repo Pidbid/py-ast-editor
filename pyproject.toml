@@ -1,0 +1,17 @@
+[project]
+name = "py-ast-editor"
+version = "0.0.1"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.13.3",
+    "mcp>=1.22.0",
+]
+
+[project.scripts]
+py-ast-editor = "py_ast_editor.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
